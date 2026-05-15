@@ -1,0 +1,215 @@
+{
+  "siteMeta": {
+    "brandName": "רשיון קבלן",
+    "tagline": "קבלו רשיון קבלן בזמן קצר"
+  },
+  "navContent": {
+    "ctaLabel": "קבלו רשיון קבלן",
+    "ctaHref": "#lead-form"
+  },
+  "heroContent": {
+    "badge": "מעל 15,000 לקוחות מרוצים",
+    "headline": " קבלו רשיון קבלן בזמן קצר מותאם אישית",
+    "subheadline": "השוו הצעות ממגוון גופים מובילים, ללא התחייבות וללא פגיעה בדירוג האשראי. יועצים מוסמכים לצידכם בכל שלב.",
+    "background": {
+      "type": "image",
+      "imageSrc": "/assets/hero/hero-bg.png",
+      "videoSrc": "/assets/hero/hero-bg.mp4",
+      "posterSrc": "/assets/hero/hero-poster.jpg",
+      "alt": "רשיון קבלן בזמן קצר"
+    },
+    "stats": [
+      { "value": "24ש׳", "label": "אישור מהיר" },
+      { "value": "0₪", "label": "עמלת פתיחה" },
+      { "value": "98%", "label": "שביעות רצון" }
+    ],
+    "form": {
+      "title": "קבלו הצעה חינם",
+      "subtitle": "מלאו את הפרטים ונחזור אליכם תוך 15 דקות",
+      "fields": {
+        "name": {
+          "label": "שם מלא",
+          "placeholder": "לדוגמה: יוסי כהן"
+        },
+        "phone": {
+          "label": "מספר טלפון",
+          "placeholder": "050-1234567"
+        },
+        "consent": {
+          "label": "אני מאשר/ת קבלת פניות טלפוניות ו-SMS בהתאם ל",
+          "linkText": "מדיניות הפרטיות",
+          "linkHref": "#privacy"
+        }
+      },
+      "submitLabel": "שלחו לי הצעה חינם",
+      "submittingLabel": "שולח...",
+      "submitErrorMessage": "משהו השתבש. נסו שוב בעוד רגע.",
+      "successTitle": "תודה! קיבלנו את הפרטים",
+      "successMessage": "יועץ יצור איתכם קשר בהקדם האפשרי."
+    }
+  },
+  "formValidationMessages": {
+    "nameRequired": "נא להזין שם מלא",
+    "nameMin": "השם חייב להכיל לפחות 2 תווים",
+    "phoneRequired": "נא להזין מספר טלפון",
+    "phoneInvalid": "נא להזין מספר טלפון ישראלי תקין",
+    "consentRequired": "יש לאשר את מדיניות הפרטיות כדי להמשיך"
+  },
+  "benefitsContent": {
+    "sectionLabel": "למה לבחור בנו",
+    "title": "יתרונות שמובילים אתכם להצלחה",
+    "subtitle": "אנחנו משלבים טכנולוגיה מתקדמת עם ליווי אנושי כדי להבטיח את ההלוואה הטובה ביותר עבורכם.",
+    "items": [
+      {
+        "id": "speed",
+        "icon": "Zap",
+        "imageSrc": "/assets/features/speed.svg",
+        "title": "אישור מהיר",
+        "description": "תהליך דיגיטלי מלא — הצעה ראשונית תוך דקות ואישור סופי עד 24 שעות."
+      },
+      {
+        "id": "rates",
+        "icon": "Percent",
+        "imageSrc": "/assets/features/rates.svg",
+        "title": "ריבית תחרותית",
+        "description": "השוואה בין עשרות גופי מימון כדי להבטיח את התנאים הטובים ביותר בשוק."
+      },
+      {
+        "id": "security",
+        "icon": "ShieldCheck",
+        "imageSrc": "/assets/features/security.svg",
+        "title": "אבטחה מלאה",
+        "description": "הצפנת SSL, תקני אבטחת מידע מחמירים ושמירה מלאה על פרטיותכם."
+      },
+      {
+        "id": "support",
+        "icon": "Headphones",
+        "imageSrc": "/assets/features/support.svg",
+        "title": "ליווי אישי",
+        "description": "יועץ פיננסי ייעודי זמין בטלפון, בוואטסאפ ובמייל לאורך כל התהליך."
+      },
+      {
+        "id": "flexibility",
+        "icon": "SlidersHorizontal",
+        "imageSrc": "/assets/features/flexibility.svg",
+        "title": "גמישות בתשלום",
+        "description": "פריסה עד 120 תשלומים, דחיית תשלום ראשון ואפשרות לפירעון מוקדם."
+      },
+      {
+        "id": "transparency",
+        "icon": "Eye",
+        "imageSrc": "/assets/features/transparency.svg",
+        "title": "שקיפות מלאה",
+        "description": "ללא עמלות נסתרות — כל העלויות מוצגות מראש בבירור מלא."
+      }
+    ]
+  },
+  "processContent": {
+    "sectionLabel": "איך זה עובד",
+    "title": "שלושה צעדים פשוטים להלוואה",
+    "subtitle": "תהליך קצר, ברור וללא בירוקרטיה מיותרת.",
+    "steps": [
+      {
+        "id": "step-1",
+        "number": 1,
+        "title": "ממלאים טופס קצר",
+        "description": "משאירים פרטי קשר בטופס למעלה. זה לוקח פחות מדקה ואינו מחייב."
+      },
+      {
+        "id": "step-2",
+        "number": 2,
+        "title": "מקבלים הצעות מותאמות",
+        "description": "יועץ פיננסי בודק את הפרופיל שלכם ומציג מספר הצעות להשוואה."
+      },
+      {
+        "id": "step-3",
+        "number": 3,
+        "title": "חותמים ומקבלים כסף",
+        "description": "בוחרים את ההצעה המתאימה, חותמים דיגיטלית והכסף מועבר לחשבון."
+      }
+    ]
+  },
+  "testimonialsContent": {
+    "sectionLabel": "לקוחות ממליצים",
+    "title": "סיפורי הצלחה אמיתיים",
+    "subtitle": "אלפי ישראלים כבר מימנו איתנו חלומות, פרויקטים ומטרות.",
+    "items": [
+      {
+        "id": "testimonial-1",
+        "name": "דנה לוי",
+        "role": "בעלת עסק קטן, תל אביב",
+        "quote": "קיבלתי הצעה תוך שעה והכסף בחשבון למחרת. השירות היה אדיב, מקצועי ושקוף לחלוטין.",
+        "rating": 5,
+        "mediaType": "image",
+        "imageSrc": "/assets/testimonials/dana.jpg",
+        "videoSrc": "/assets/videos/testimonial-dana.mp4",
+        "posterSrc": "/assets/testimonials/dana-poster.jpg"
+      },
+      {
+        "id": "testimonial-2",
+        "name": "אבי מזרחי",
+        "role": "מהנדס, חיפה",
+        "quote": "השוויתי בין שלוש הצעות במקום אחד וחסכתי אלפי שקלים בריבית. ממליץ בחום!",
+        "rating": 5,
+        "mediaType": "video",
+        "imageSrc": "/assets/testimonials/avi.jpg",
+        "videoSrc": "/assets/videos/testimonial-avi.mp4",
+        "posterSrc": "/assets/testimonials/avi-poster.jpg"
+      },
+      {
+        "id": "testimonial-3",
+        "name": "מיכל אברהם",
+        "role": "אם לשלושה, באר שבע",
+        "quote": "הייתי חוששת מהליך מסובך, אבל הכל התבצע אונליין בנוחות מהבית. תודה רבה!",
+        "rating": 4,
+        "mediaType": "image",
+        "imageSrc": "/assets/testimonials/michal.jpg",
+        "videoSrc": "/assets/videos/testimonial-michal.mp4",
+        "posterSrc": "/assets/testimonials/michal-poster.jpg"
+      }
+    ]
+  },
+  "faqContent": {
+    "sectionLabel": "שאלות נפוצות",
+    "title": "יש לכם שאלות? יש לנו תשובות",
+    "subtitle": "ריכזנו את השאלות הנפוצות ביותר מלקוחות חדשים.",
+    "items": [
+      {
+        "id": "faq-1",
+        "question": "האם הבדיקה משפיעה על דירוג האשראי?",
+        "answer": "לא. הבדיקה הראשונית היא \"רכה\" (Soft Inquiry) ואינה נרשמת במאגר נתוני האשראי. רק לאחר אישורכם הסופי תתבצע בדיקה מלאה."
+      },
+      {
+        "id": "faq-2",
+        "question": "מה סכום ההלוואה המקסימלי?",
+        "answer": "ניתן לקבל הלוואה בין 10,000 ₪ ל-500,000 ₪, בהתאם לפרופיל האשראי, להכנסה ולמטרת ההלוואה."
+      },
+      {
+        "id": "faq-3",
+        "question": "כמה זמן לוקח לקבל את הכסף?",
+        "answer": "לאחר חתימה דיגיטלית על ההסכם, הכסף מועבר לרוב תוך 24–48 שעות עסקים ישירות לחשבון הבנק."
+      },
+      {
+        "id": "faq-4",
+        "question": "האם יש עמלות נסתרות?",
+        "answer": "ממש לא. כל העלויות — ריבית, עמלות ותשלומים — מוצגות בבירור לפני החתימה. אין הפתעות."
+      },
+      {
+        "id": "faq-5",
+        "question": "למי מיועד השירות?",
+        "answer": "לכל מי שמחזיק בכרטיס אשראי ישראלי, בגיל 21–70, עם הכנסה קבועה וללא הגבלות משפטיות חמורות."
+      }
+    ]
+  },
+  "footerContent": {
+    "copyright": "© 2026 הלוואה חכמה. כל הזכויות שמורות.",
+    "links": [
+      {
+        "id": "privacy",
+        "label": "מדיניות פרטיות",
+        "href": "#privacy"
+      }
+    ],
+    "disclaimer": "המידע באתר אינו מהווה ייעוץ פיננסי. תנאי ההלוואה כפופים לאישור הגוף המממן."
+  }
+}
